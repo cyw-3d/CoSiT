@@ -1,0 +1,45 @@
+{
+  "layout": {
+    "rows": [
+      "physical_proxy",
+      "cosit_render"
+    ],
+    "columns": [
+      "external_1",
+      "external_2",
+      "wrist"
+    ]
+  },
+  "clips": [
+    {
+      "instruction": "Grasp the red cup",
+      "url": "https://cyw-3d.github.io/projects/CoSiT/media/lift-red.mp4",
+      "preview": "lift-red.jpg",
+      "width": 960,
+      "height": 360,
+      "fps": 15,
+      "frames": 133,
+      "sha256": "c4cb2f1bef20041dc6a9dd50d06eb73c1446c8b0ec90596a406dcb03840c00b7"
+    },
+    {
+      "instruction": "Grasp the green cup",
+      "url": "https://cyw-3d.github.io/projects/CoSiT/media/lift-green.mp4",
+      "preview": "lift-green.jpg",
+      "width": 960,
+      "height": 360,
+      "fps": 15,
+      "frames": 133,
+      "sha256": "e2a2990bdbff67aef992b69f6addd8a59c8b064f347dda7dce1652f76f8f58fa"
+    },
+    {
+      "instruction": "Grasp the green packet on the right",
+      "url": "https://cyw-3d.github.io/projects/CoSiT/media/lift-packet.mp4",
+      "preview": "lift-packet.jpg",
+      "width": 960,
+      "height": 360,
+      "fps": 15,
+      "frames": 133,
+      "sha256": "81657021cfb8cd3e7864f204874a8e9afe95c94126cc932411a48fe8a400f97e"
+    }
+  ]
+}

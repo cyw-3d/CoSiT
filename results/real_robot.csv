@@ -1,0 +1,25 @@
+task,context,segments,active_seconds,status,timing_scope
+Wipe spill with towel,No context,61,453.1,completed,active_execution
+Wipe spill with towel,GigaWorld,58,295.6,completed,active_execution
+Wipe spill with towel,Ctrl-World,150,818.2,completed,active_execution
+Wipe spill with towel,Physics engine,134,472.0,completed,active_execution
+Wipe spill with towel,CoSiT,15,302.0,completed,active_execution
+Wipe spill with towel,Real-robot experience,9,43.3,completed,active_execution
+Place raccoon on mat,No context,15,132.8,completed,active_execution
+Place raccoon on mat,GigaWorld,52,408.8,completed,active_execution
+Place raccoon on mat,Ctrl-World,41,395.1,completed,active_execution
+Place raccoon on mat,Physics engine,22,91.2,completed,active_execution
+Place raccoon on mat,CoSiT,8,58.2,completed,active_execution
+Place raccoon on mat,Real-robot experience,11,50.8,completed,active_execution
+Push box into gap,No context,24,270.2,completed,active_execution
+Push box into gap,GigaWorld,22,535.5,completed,active_execution
+Push box into gap,Ctrl-World,44,347.3,completed,active_execution
+Push box into gap,Physics engine,390,988.7,incomplete,active_execution
+Push box into gap,CoSiT,8,170.8,completed,active_execution
+Push box into gap,Real-robot experience,5,74.8,completed,active_execution
+Stand bottle upright,No context,21,173.1,completed,active_execution
+Stand bottle upright,GigaWorld,66,272.3,completed,active_execution
+Stand bottle upright,Ctrl-World,27,182.6,completed,active_execution
+Stand bottle upright,Physics engine,39,183.9,completed,active_execution
+Stand bottle upright,CoSiT,15,90.1,completed,arm_only
+Stand bottle upright,Real-robot experience,7,34.0,completed,active_execution

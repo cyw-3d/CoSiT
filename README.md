@@ -25,3 +25,13 @@
 | Active execution time | 1,029.2 s | **621.1 s** | **39.7%** |
 
 [Compare the runs side by side](https://cyw-3d.github.io/projects/CoSiT/#robot) for wiping a spill, placing a plush raccoon, pushing a box, and standing a bottle upright. Each task has one run per condition. Active time excludes exploration and resets. For the bottle task, the CoSiT time covers arm motion only.
+
+## Explore the project
+
+| Resource | What you can inspect |
+|:---|:---|
+| [Three grasps](examples/README.md) | Red cup, green cup and green packet in the same simulated workspace |
+| [Dataset](docs/dataset.md) | How we pair recordings with replays and split scenes between training and testing |
+| [Results](results/README.md) | Downloadable tables for real-robot transfer, video prediction and proxy ablations |
+| [Evaluation settings](configs/evaluation.yaml) | Frame sampling, camera views and metric parameters |
+| [Citation](CITATION.cff) | Preprint title and authors |

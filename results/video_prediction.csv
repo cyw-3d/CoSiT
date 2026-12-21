@@ -1,0 +1,11 @@
+setting,method,psnr_db,ssim,mse,lpips,jepa_similarity,trajectory_accuracy
+single_window,GigaWorld,21.94,0.7695,786.20,0.1118,0.7995,67.17
+single_window,Ctrl-World,21.51,0.7423,797.23,0.1363,0.8565,62.73
+single_window,Wan2.2,21.65,0.7669,843.87,0.1141,0.7908,81.43
+single_window,Cosmos,21.96,0.7754,808.09,0.1076,0.8422,105.55
+single_window,CoSiT,23.87,0.8138,519.92,0.0896,0.8007,99.25
+autoregressive,GigaWorld,18.46,0.6836,1622.39,0.2012,0.8835,31.03
+autoregressive,Ctrl-World,17.99,0.6481,1721.65,0.2426,0.8452,38.78
+autoregressive,Wan2.2,17.52,0.6321,1935.92,0.2517,0.8371,36.76
+autoregressive,Cosmos,17.64,0.6367,1917.04,0.2481,0.8807,40.80
+autoregressive,CoSiT,20.49,0.7374,1130.74,0.1622,0.9022,54.99

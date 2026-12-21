@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the CoSiT preprint when using these results."
+title: "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation"
+authors:
+  - given-names: Yongwei
+    family-names: Chen
+  - given-names: Zexin
+    family-names: He
+  - given-names: Zhi
+    family-names: Hou
+  - given-names: Xingang
+    family-names: Pan
+url: "https://cyw-3d.github.io/projects/CoSiT/"
+preferred-citation:
+  type: generic
+  title: "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation"
+  authors:
+    - given-names: Yongwei
+      family-names: Chen
+    - given-names: Zexin
+      family-names: He
+    - given-names: Zhi
+      family-names: Hou
+    - given-names: Xingang
+      family-names: Pan
+  year: 2026
+  notes: "Preprint"
+  url: "https://cyw-3d.github.io/projects/CoSiT/"

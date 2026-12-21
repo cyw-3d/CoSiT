@@ -1,0 +1,56 @@
+# Reference settings for the reported video metrics (Appendix B).
+source:
+  fps: 15
+  frame_index_origin: 0
+  test_episodes: 191
+  views: [external_1, external_2, wrist]
+  view_aggregation: mean_before_rounding
+
+prediction:
+  single_window:
+    history: recorded
+    window_frames: 33
+    stride_frames: 16
+    include_final_end_aligned_window: true
+    # For start s, round down to a multiple of 3, then add each offset.
+    frame_metric_alignment: 3
+    frame_metric_offsets: [6, 12, 18, 24]
+    retain_only_in_window: true
+  autoregressive:
+    history: generated_after_initial_observation
+    first_scored_frame: 6
+    frame_metric_stride: 6
+
+frame_metrics:
+  color_space: RGB
+  crop_width_px: 320
+  crop_height_px: 180
+  pixel_range: [0, 255]
+  aggregation: mean_per_episode_then_mean_across_episodes
+  lpips:
+    backbone: alexnet
+    version: "0.1"
+
+video_metrics:
+  jepa_similarity:
+    encoder: V-JEPA ViT-H/16
+    probe: Something-Something V2
+    frames_per_sequence: 16
+    sampling: uniform
+    padding: repeat_last_frame
+    mmd_kernel: squared_normalized_dot_product
+    include_diagonal: true
+    exponential_scale: -40
+  trajectory_accuracy:
+    tracker: SAM3
+    coordinate_normalization: image_width_and_height
+    alignment: FastDTW
+    distance: euclidean
+    min_reference_detections: 2
+    min_reference_coverage: 0.10
+    missing_prediction_score: 0
+    denominator_floor: 1.0e-8
+
+# Column names match the video prediction and proxy ablation CSV files.
+maximize: [psnr_db, ssim, jepa_similarity, trajectory_accuracy]
+minimize: [mse, lpips]
