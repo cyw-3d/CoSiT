@@ -4,7 +4,7 @@
   <a href="https://cyw-3d.github.io/projects/CoSiT/"><strong>Project page</strong></a> &nbsp; · &nbsp;
   <a href="https://cyw-3d.github.io/projects/CoSiT/media/overview.mp4">Watch video</a> &nbsp; · &nbsp;
   <a href="https://cyw-3d.github.io/projects/CoSiT/#robot">Real-robot trials</a> &nbsp; · &nbsp;
-  <a href="https://cyw-3d.github.io/projects/CoSiT/#demos">Interactive demos</a>
+  <a href="https://cyw-3d.github.io/projects/CoSiT/#demos">Video demos</a>
 </p>
 
 **Can a robot practice in simulation before it touches anything in the real world?** To wipe up a spill, our robot used 61 action segments without a trial record. With a record of its simulated trials, the same policy finished in **15**.
