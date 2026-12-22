@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://cyw-3d.github.io/projects/CoSiT/"><strong>Project page</strong></a> &nbsp; · &nbsp;
+  <a href="https://arxiv.org/abs/2612.34071">Paper</a> &nbsp; · &nbsp;
   <a href="https://cyw-3d.github.io/projects/CoSiT/media/overview.mp4">Watch video</a> &nbsp; · &nbsp;
   <a href="https://cyw-3d.github.io/projects/CoSiT/#robot">Real-robot trials</a> &nbsp; · &nbsp;
   <a href="https://cyw-3d.github.io/projects/CoSiT/#demos">Video demos</a>
@@ -34,4 +35,4 @@
 | [Dataset](docs/dataset.md) | How we pair recordings with replays and split scenes between training and testing |
 | [Results](results/README.md) | Downloadable tables for real-robot transfer, video prediction and proxy ablations |
 | [Evaluation settings](configs/evaluation.yaml) | Frame sampling, camera views and metric parameters |
-| [Citation](CITATION.cff) | Preprint title and authors |
+| [Citation](CITATION.cff) | Citation details for arXiv:2612.34071 |
